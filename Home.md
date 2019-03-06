@@ -50,10 +50,14 @@ In order to test your plugin and have it published you will need to follow the i
 
 NOTE: clone this repository and the edge-react-gui repository into the same folder. Do not change the names of the folders from their defaults. This will be important for testing. 
 
+Follow instructions in Gui Wiki for integration into app
+[instructions](https://github.com/EdgeApp/edge-react-gui/wiki/Integration-of-an-exchange-plugin)
+
 ## Testing
-In order to test your plugin ....
-
-
+Anytime you want to make changes to your plugin and test in the app, the easiest way to do this is to leverage updot.
+1. Save your changes in your local branch of this repository
+2. In terminal, in the top level director of edge-react-gui `npm run updot edge-exchange-plugins`
+This will update the dependency. 
 
 ## Submit PR 
-Once your plugin is tested. submit a PR. In addition you will 
+Once your plugin is tested. submit a PR. You will need to also submit a PR for changes in edge-react-gui 
